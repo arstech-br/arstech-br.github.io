@@ -25,6 +25,16 @@
       text-align: center;
       box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
     }
+    .avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #38bdf8;
+      box-shadow: 0 0 20px rgba(56, 189, 248, 0.25);
+      margin: 0 auto 14px;
+      display: block;
+    }
     .badge {
       display: inline-block;
       background: rgba(56, 189, 248, 0.12);
@@ -34,16 +44,25 @@
       border-radius: 999px;
       font-size: 12px;
       font-weight: 600;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
     h1 { font-size: 22px; font-weight: 700; color: #f8fafc; margin-bottom: 6px; }
     .subtitle { font-size: 13px; color: #94a3b8; margin-bottom: 14px; }
     .bio { font-size: 14px; line-height: 1.55; color: #cbd5e1; margin-bottom: 20px; }
-    .tags { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-bottom: 24px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-bottom: 10px; }
+    .lang-tags { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-bottom: 24px; }
     .tag {
       background: #1e293b;
       color: #7dd3fc;
       font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      border: 1px solid #334155;
+    }
+    .lang-tag {
+      background: rgba(30, 41, 59, 0.65);
+      color: #cbd5e1;
+      font-size: 11.5px;
       padding: 4px 10px;
       border-radius: 8px;
       border: 1px solid #334155;
@@ -69,6 +88,7 @@
 </head>
 <body>
   <div class="card">
+    <img class="avatar" src="anasilva.png" alt="Ana Rodrigues" />
     <span class="badge">@arstech.br</span>
     <h1>Ana Rodrigues</h1>
     <p class="subtitle">IT Technician • Computer Systems Student (UFF)</p>
@@ -80,7 +100,14 @@
       <span class="tag">🌐 Networks</span>
       <span class="tag">🗄️ Databases</span>
       <span class="tag">🔐 Cybersecurity</span>
-      <span class="tag">🌍 PT • EN • FR • DE</span>
+      <span class="tag">⚙️ Software Eng.</span>
+      <span class="tag">🧪 QA & Testing</span>
+    </div>
+    <div class="lang-tags">
+      <span class="lang-tag">🇧🇷 Português</span>
+      <span class="lang-tag">🇺🇸 English</span>
+      <span class="lang-tag">🇫🇷 Français</span>
+      <span class="lang-tag">🇩🇪 Deutsch</span>
     </div>
     <div class="links">
       <a class="btn" href="https://github.com/arstech-br" target="_blank">💻 GitHub — Códigos & Projetos</a>
